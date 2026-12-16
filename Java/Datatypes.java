@@ -2,7 +2,7 @@ public class Datatypes {
     public static void main(String[] args) {
     
         boolean isAvailable = true;
-        
+
         // Integer data types
         byte age = 30;
         short numbers = 30000;
@@ -14,7 +14,6 @@ public class Datatypes {
         double managersalary = 100000000.578;
 
         char gender = 'M';
-    
         String name = "BCAS";
         String password = "BCAS@123";
 
